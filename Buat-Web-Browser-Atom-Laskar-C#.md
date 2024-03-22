@@ -186,3 +186,7 @@ namespace atomDesktop
 ![image](https://github.com/habibmarzuqi/c-/assets/23160852/aea93154-12c6-4bff-b58b-d75e25500102)
 
 debug
+
+![image](https://github.com/habibmarzuqi/c-/assets/23160852/cd56beba-5884-4e8a-b9e6-f33d66984f0e)
+
+`dotnet publish -c Release -r win-x64 --self-contained true`
