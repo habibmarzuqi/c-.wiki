@@ -182,3 +182,7 @@ namespace atomDesktop
     }
 }
 `
+
+![image](https://github.com/habibmarzuqi/c-/assets/23160852/aea93154-12c6-4bff-b58b-d75e25500102)
+
+debug
